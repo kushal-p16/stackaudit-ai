@@ -217,11 +217,13 @@ The lead capture form includes a hidden `website` field:
 
 - [ ] Run migration `0002_lockdown_rls.sql` on production database
 - [ ] Verify `SUPABASE_SERVICE_ROLE_KEY` is set (not anonymous key)
+- [ ] Set `NEXT_PUBLIC_APP_URL=https://stackaudit-ai-rfdp.vercel.app` in Vercel environment variables
 - [ ] Confirm rate limit environment variables are appropriate for traffic
 - [ ] Set up error monitoring for `[supabase]` log prefix
-- [ ] Test share URLs to confirm audits load correctly server-side
+- [ ] Test share URLs to confirm audits load correctly server-side (e.g., https://stackaudit-ai-rfdp.vercel.app/r/[id])
 - [ ] Verify honeypot drops spam submissions without errors
 
 ---
 
 **Status**: Production-ready. All security discrepancies resolved.
+**Live deployment**: https://stackaudit-ai-rfdp.vercel.app

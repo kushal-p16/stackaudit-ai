@@ -8,21 +8,9 @@ redundant subscriptions, and cheaper alternatives with the actual math. Every
 audit produces a shareable report you can forward to the person who owns
 billing.
 
-**Live demo**: `https://stackaudit.example.com` · _(replace with your Vercel URL)_
+**Live demo**: **https://stackaudit-ai-rfdp.vercel.app/**
 
----
-
-## Screenshots
-
-Replace these placeholders once you deploy:
-
-```
-docs/screenshots/hero.png           — landing hero
-docs/screenshots/audit-form.png     — the stack input form
-docs/screenshots/dashboard.png      — results dashboard
-docs/screenshots/share-report.png   — public share page
-docs/screenshots/email.png          — transactional email
-```
+Try it now — no signup, no auth. Enter your AI stack and get instant savings recommendations.
 
 ---
 
