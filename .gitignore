@@ -21,8 +21,6 @@ dist/
 # env files
 .env
 .env*.local
-
-# typescript
 *.tsbuildinfo
 next-env.d.ts
 
@@ -37,3 +35,6 @@ yarn-error.log*
 # IDE
 .vscode/
 .idea/
+
+# vercel
+.vercel
